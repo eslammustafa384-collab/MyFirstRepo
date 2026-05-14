@@ -1,0 +1,6 @@
+My Personal and Academic Goals for Next Year
+- Master the fundamentals of Linux administration and shell scripting
+- Gain proficiency in Git and GitHub for version control and collaboration
+- Build and contribute to open-source projects
+- Improve my problem-solving and algorithmic thinking skills
+- Complete a certification in cloud computing or DevOps
